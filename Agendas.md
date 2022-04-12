@@ -1,5 +1,6 @@
 ### 4/13/22
 * Recurring day/time decision
+* Working notes document
 * Use cases & requirements discussion
 
 
