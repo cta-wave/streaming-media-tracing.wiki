@@ -1,9 +1,10 @@
 ### 4/13/22
+* CTA Disclaimer
 * Recurring day/time decision
 * Working notes document
-* Use cases & requirements discussion
+* Scope & Scenarios
+* Identify prior work - working draft (CMSD, Proxy Status, Open Telemetry, W3C Tracing)
 
-
-### Up Next
-* Prior Work
-* Refinement of use cases & requirements
+### 4/27/22
+* Prior Work Review
+* Refinement of scope & requirements
