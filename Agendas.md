@@ -1,3 +1,8 @@
+### 4/28/22
+* CTA Disclaimer
+* Scope & Scenarios - continued
+* Identify prior work - working draft (CMSD, Proxy Status, Open Telemetry, W3C Tracing)
+
 ### 4/13/22
 * CTA Disclaimer
 * Recurring day/time decision
