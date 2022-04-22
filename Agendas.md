@@ -9,7 +9,3 @@
 * Working notes document
 * Scope & Scenarios
 * Identify prior work - working draft (CMSD, Proxy Status, Open Telemetry, W3C Tracing)
-
-### 4/27/22
-* Prior Work Review
-* Refinement of scope & requirements
