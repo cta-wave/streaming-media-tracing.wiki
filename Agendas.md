@@ -2,8 +2,8 @@
 * CTA Disclaimer
 * Scope & Scenarios - document status
 * Prior Work 
-** CMSD Discussions - Will Law
-** Proxy Status - Chris Lemmons (time permitting)
+> * CMSD Discussions - Will Law
+> * Proxy Status - Chris Lemmons (time permitting)
 * Identify other prior work - working draft (Open Telemetry, W3C Tracing) - what else (time permitting)
 
 ### 4/14/22
