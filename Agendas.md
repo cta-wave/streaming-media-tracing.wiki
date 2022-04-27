@@ -8,7 +8,7 @@
     * Example: Live stream real-time publication of chunks & manifests
 
 * Next Session
-    * CMSD Discussions - Will Law
+    * Prior Work: CMSD Tracing Discussions & Design  - Will Law
     * TBD
 
 
