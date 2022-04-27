@@ -1,4 +1,5 @@
 ### 4/28/22
+* Slack
 * Scope & Scenarios - document status
 * Prior Work 
     * Proxy Status - Chris Lemmons
