@@ -10,7 +10,7 @@
     * Identify other prior work - working draft (Open Telemetry, W3C Tracing) - what else?
 * Debate Topic List Creation
     * Example: Player timeouts & the need for independent telemetry channels (log streaming, real-time data transfer, etc)
-    * Example: Live stream real-time publication of chunk & manifests delivery
+    * Example: Live stream real-time publication of chunk & manifest delivery
 
 
 ### 4/14/22
