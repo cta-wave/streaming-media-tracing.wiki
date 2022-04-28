@@ -8,7 +8,7 @@
     * Example: Player timeouts & the need for independent telemetry channels (log streaming, real-time data transfer, etc)
     * Example: Live stream real-time publication of chunks & manifests
 
-* Next Session
+* Looking Ahead
     * Prior Work: CMSD Tracing Discussions & Design  - Will Law
     * TBD (Proposal: May 19 at 9 am PT)
 
