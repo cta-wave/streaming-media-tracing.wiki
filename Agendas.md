@@ -1,6 +1,7 @@
 ### 4/28/22
 * Quick Topics
     * Slack
+    * New working document location
     * Next Session - Prior Work: CMSD Tracing Discussions & Design  - Will Law
     * Proposal: May 19 at 9 am PT
 * Scope & Scenarios - document status
