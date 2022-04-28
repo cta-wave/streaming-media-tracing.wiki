@@ -10,7 +10,8 @@
 
 * Next Session
     * Prior Work: CMSD Tracing Discussions & Design  - Will Law
-    * TBD
+    * TBD (Proposal: May 19 at 9 am PT)
+
 
 
 ### 4/14/22
