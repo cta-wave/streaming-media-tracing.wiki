@@ -1,5 +1,8 @@
 ### 4/28/22
-* Slack
+* Quick Topics
+    * Slack
+    * Next Session - Prior Work: CMSD Tracing Discussions & Design  - Will Law
+    * Proposal: May 19 at 9 am PT
 * Scope & Scenarios - document status
 * Prior Work 
     * Proxy Status - Chris Lemmons
@@ -7,11 +10,6 @@
 * Tracing Notes doc review focused on generating discussion/debate topics
     * Example: Player timeouts & the need for independent telemetry channels (log streaming, real-time data transfer, etc)
     * Example: Live stream real-time publication of chunks & manifests
-
-* Looking Ahead
-    * Prior Work: CMSD Tracing Discussions & Design  - Will Law
-    * TBD (Proposal: May 19 at 9 am PT)
-
 
 
 ### 4/14/22
