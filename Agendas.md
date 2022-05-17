@@ -1,6 +1,6 @@
 ### 5/18/22
 * Quick Items (5 minutes)
-    * Slack follow-up - only 4 members so far
+    * Slack follow-up - how many members have Slack licenses?
     * Prior work call for experts - OpenTelemetry, Trace Context
 * SVA Presentation quick review - Chris, Josh (10 minutes)
 * CMSD Tracing Design - Will (40 minutes)
