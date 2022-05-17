@@ -1,5 +1,5 @@
 ### 5/18/22
-* Quick Items
+* Quick Items (5 minutes)
     * Slack follow-up - only 4 members so far
     * Prior work call for experts - OpenTelemetry, Trace Context
 * SVA Presentation quick review - Chris, Josh (10 minutes)
