@@ -1,4 +1,9 @@
 ### 4/28/22
+* Prior work call for experts - OpenTelemetry, Trace Context
+* SVA Presentation quick review - Chris, Josh (10 minutes)
+* CMSD Tracing Design - Will (40 minutes)
+
+### 4/28/22
 * Quick Topics
     * Slack
     * New working document location
