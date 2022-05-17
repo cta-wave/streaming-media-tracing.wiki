@@ -1,4 +1,5 @@
 ### 5/18/22
+* Slack follow-up - only 4 members so far
 * Prior work call for experts - OpenTelemetry, Trace Context
 * SVA Presentation quick review - Chris, Josh (10 minutes)
 * CMSD Tracing Design - Will (40 minutes)
