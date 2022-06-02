@@ -1,3 +1,9 @@
+## 6/2/22
+* Quick Item
+    * Reschedule or cancel June 30th
+* W3C Distributed Tracing - Chris
+* Discussion
+
 ### 5/18/22
 * Quick Items (5 minutes)
     * Slack follow-up - Free workspace has been established. How many members have Slack licenses?
