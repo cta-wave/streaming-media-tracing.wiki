@@ -1,4 +1,4 @@
-## 6/2/22
+### 6/2/22
 * Quick Item
     * Reschedule or cancel June 30th
 * W3C Distributed Tracing - Chris
