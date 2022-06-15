@@ -1,3 +1,6 @@
+### 6/16/22
+* Prior Work: Open Telemetry - Chris Lemmons
+
 ### 6/2/22
 * Quick Item
     * Reschedule or cancel June 30th
