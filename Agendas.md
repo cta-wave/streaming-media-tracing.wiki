@@ -1,3 +1,9 @@
+### 7/7/22
+* Focus Areas for the working group
+* Prior Work - review & conclusions
+* Charter - time permitting
+
+
 ### 6/16/22
 * Prior Work: Open Telemetry - Chris Lemmons
 
