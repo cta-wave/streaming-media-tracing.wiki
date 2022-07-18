@@ -1,3 +1,7 @@
+### 7/21/22
+* Charter review
+* Scoping decisions
+
 ### 7/7/22
 * Proposed focus areas for the working group 
 * Prior work quick review & conclusions 
