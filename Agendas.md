@@ -1,3 +1,8 @@
+### 8/4/22
+* Streaming Media Request Tracing Draft
+  * Skeleton/outline - Chris
+  * Discussion topics from outline
+
 ### 7/21/22
 * Charter review
 * Scoping decisions
