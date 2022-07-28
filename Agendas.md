@@ -3,6 +3,9 @@
   * Skeleton/outline - Chris
   * Discussion topics from outline
 
+  * Example - durations vs. timestamps
+    * timestamp precision - nanosecs vs. microsecs, vs. millisecs
+
 ### 7/21/22
 * Charter review
 * Scoping decisions
