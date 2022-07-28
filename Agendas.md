@@ -3,8 +3,11 @@
   * Skeleton/outline - Chris
   * Discussion topics from outline
 
-  * Example - durations vs. timestamps
-    * timestamp precision - nanosecs vs. microsecs, vs. millisecs
+  * Examples
+    * Durations vs. timestamps
+      * timestamp precision - nanosecs vs. microsecs, vs. millisecs
+    * Representing non-linear request flows (redirects, retries)
+    * Representing request collapsing scenarios - trailers?
 
 ### 7/21/22
 * Charter review
