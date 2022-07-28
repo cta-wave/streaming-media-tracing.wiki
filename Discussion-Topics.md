@@ -1,8 +1,7 @@
+* Next focus area - Streaming Media Request Tracing
+
+
 For each topic - is this a group discussion or a draft proposal written by one or more people for review?
-
-* Group focus - next 3-4 sessions?
-  * Request tracing
-
 * Delivery over unmanaged vs. private/managed networks
 * Protocol/containers  - DASH, HLS, CMAF, WebRTC, LL/ULL live streaming options
 * Transport - HTTP, QUIC?
