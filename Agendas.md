@@ -1,3 +1,10 @@
+### 8/18/22
+* General comments on the introduction
+* Timing-related claims
+* Review currently defined keys
+* Session & request ids
+* Trace data structure and semantics
+
 ### 8/4/22
 * Streaming Media Request Tracing Draft
   * Skeleton/outline - Chris
