@@ -1,3 +1,11 @@
+### 9/1/22
+* Continued discussion of
+   * Numbered parameters
+   * Timing-related claims 
+   * Trace data structure and semantics
+* Session & request ids
+* Scenario brainstorm
+
 ### 8/18/22
 * General comments on the introduction
 * Timing-related claims
