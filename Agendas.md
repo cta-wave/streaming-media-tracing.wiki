@@ -1,10 +1,10 @@
 ### 9/15/22
 * Short topics
-  ** Chris out for this session
-  ** Next meeting time canceled - will resume on 10/13
+  * Chris out for this session
+  * Next meeting time canceled - will resume on 10/13
 * Tracing scenarios
-  ** Configurations
-  ** Request flows
+  * Configurations
+  * Request flows
 
 ### 9/1/22
 * Continued discussion of
