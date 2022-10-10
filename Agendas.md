@@ -1,3 +1,8 @@
+### 10/13/22
+* Header structure - revised next hop format + diagrams
+  * Simple + origin failover examples
+
+
 ### 9/15/22
 * Short topics
   * Chris out for this session
