@@ -1,3 +1,8 @@
+### 10/26/22
+* Revised header structure - continued review
+* Timing-related claims - examples
+
+
 ### 10/13/22
 * Header structure - revised next hop format + diagrams
   * Simple + origin failover examples
