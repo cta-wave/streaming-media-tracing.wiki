@@ -1,3 +1,7 @@
+## 11/10/22
+* Continued discussion from last week on header structure.
+* Brainstorming parameters — Collecting ideas for data we can attach to requests and responses.
+
 ### 10/26/22
 * Revised header structure - continued review
 * Timing-related claims - examples
