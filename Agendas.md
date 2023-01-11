@@ -1,7 +1,7 @@
 ## 1/12/22
 * Check in - where are we now & what's next?
-* Scenario list development
-* Scenario working session on 1 or 2 scenarios
+* Configurations, request flows, & scenario itemization
+* Scenario deep dives (1 or 2 scenarios)
 
 ## 12/8/22
 * Parameter definition sharing with CMSD-dynamic, Proxy Status, Cache Status
