@@ -1,3 +1,7 @@
+## 1/26/23
+* Scenario deep dives
+
+
 ## 1/12/23
 * Check in - where are we now & what's next?
 * Configurations, request flows, & scenario itemization
