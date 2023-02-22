@@ -1,4 +1,10 @@
 ## 1/26/23
+* Continued discussions
+  * scenario deep dives to vet header design and surface additional data elements
+  * the relationship between RT headers and other standards-based headers (CMSD, Proxy Status, etc)
+
+
+## 1/26/23
 * Scenario deep dives
 
 
