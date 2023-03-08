@@ -1,3 +1,9 @@
+## 3/9/23
+* Review new document set
+* Continue discussion of non-participating clients
+* Discuss non-participating CDNs & origins
+
+
 ## 1/26/23
 * Continued discussions
   * scenario deep dives to vet header design and surface additional data elements
