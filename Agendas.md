@@ -1,3 +1,10 @@
+## 4/6/23
+* 
+
+## 3/23/23
+* Continue to discuss non-participating clients and request id generation in that context. 
+* This includes possible use of trace id from trace context. 
+
 ## 3/9/23
 * Review new document set
 * Continue discussion of non-participating clients
