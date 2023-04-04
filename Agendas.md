@@ -1,6 +1,6 @@
 ## 4/6/23
 * Discussion Roadmap - tune & prioritize?
-* Discussion - examples using trace context & trace data together
+* Review examples using trace context & trace data together
 * Use case: sequence of stacked cdns with live transcoding at multiple intermediary points between cdns
 * Trace context on request only or do we need it in response headers
 * Interaction with push flows?
