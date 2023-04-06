@@ -1,3 +1,8 @@
+## 4/20/23
+* Review trace parent/trace id generation and propagation semantics
+* Interaction of trace id handling with push flows
+* Further triage on the discussion roadmap
+
 ## 4/6/23
 * Discussion Roadmap - tune & prioritize?
 * Review examples using trace context & trace data together
