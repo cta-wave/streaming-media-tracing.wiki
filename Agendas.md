@@ -1,3 +1,7 @@
+##5/18/23
+* Multiple sources with different IDs integrate at different stages (push workflow & multi-camera)
+* Discussion roadmap refinement
+
 ## 4/20/23
 * Review trace parent/trace id generation and propagation semantics
 * Interaction of trace id handling with push flows
