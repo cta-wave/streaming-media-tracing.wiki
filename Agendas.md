@@ -1,4 +1,9 @@
-##5/18/23
+## 5/25/23
+* Goals review
+* Document status & management
+* Intent-based tracing & flows (e.g. DRM license challenges, client-side CDN switching, CSAI, etc.)
+
+## 5/18/23
 * Multiple sources with different IDs integrate at different stages (push workflow & multi-camera)
 * Discussion roadmap refinement
 
