@@ -1,3 +1,8 @@
+# 6/8/23
+* Session ID & Request ID handling - leveraging CMCD sid, trace parent, etc. (Chris's new example)
+* Relating auxiliary data for fulfilling a request to the request graph itself
+
+
 ## 5/25/23
 * Goals review
 * Document status & management
