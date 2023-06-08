@@ -1,3 +1,8 @@
+# 6/22/23
+* Continued discussion of Session ID, Request ID parameter handling
+  * Interactions with CMCD.sid, trace-parent
+  * Example of the entire request graph, diagrams, narrative
+
 # 6/8/23
 * Session ID & Request ID handling - leveraging CMCD sid, trace parent, etc. (Chris's new example)
 * Relating auxiliary data for fulfilling a request to the request graph itself
