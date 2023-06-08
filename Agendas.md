@@ -1,6 +1,6 @@
 # 6/22/23
 * Continued discussion of Session ID, Request ID parameter handling
-  * Interactions with CMCD.sid, trace-parent
+  * Interactions with cmcd.sid, tracecontext.traceparent
   * Example of the entire request graph, diagrams, narrative
 
 # 6/8/23
