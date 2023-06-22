@@ -1,3 +1,10 @@
+# 7/6/23
+* Full participation example, where everybody participates
+  * Example should have a failure an a fallback
+  * But everybody participates
+  * Initial CDN request failure, failing over to an edge on a different CDN
+* Time permitting: review text that implements the changes we've discussed
+
 # 6/22/23
 * Continued discussion of Session ID, Request ID parameter handling
   * Interactions with cmcd.sid, tracecontext.traceparent
