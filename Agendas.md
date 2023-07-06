@@ -1,4 +1,5 @@
-# 7/20/23 - carried over from the last session due to lack of quorum
+# 7/20/23
+(carried over from the last session due to lack of quorum)
 * Full participation example, where everybody participates
   * Example should have a failure an a fallback
   * But everybody participates
