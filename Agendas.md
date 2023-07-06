@@ -1,3 +1,10 @@
+# 7/20/23 - carried over from the last session due to lack of quorum
+* Full participation example, where everybody participates
+  * Example should have a failure an a fallback
+  * But everybody participates
+  * Initial CDN request failure, failing over to an edge on a different CDN
+* Time permitting: review text that implements the changes we've discussed
+
 # 7/6/23
 * Full participation example, where everybody participates
   * Example should have a failure an a fallback
