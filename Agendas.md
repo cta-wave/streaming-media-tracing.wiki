@@ -1,5 +1,5 @@
 # 8/3/23
-* Data volume management - solve the problem is wire & cost
+* Data volume management - solve the problem of wire & cost
   * Sampling - session level, on error, etc. 
   * On demand - full data set vs. sampled
   * Verbosity levels
