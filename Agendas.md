@@ -1,3 +1,10 @@
+# 8/3/23
+* Data volume management - solve the problem is wire & cost
+  * Sampling - session level, on error, etc. 
+  * On demand - full data set vs. sampled
+  * Verbosity levels
+
+
 # 7/20/23
 (carried over from the last session due to lack of quorum)
 * Full participation example, where everybody participates
