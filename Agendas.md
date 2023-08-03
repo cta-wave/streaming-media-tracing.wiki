@@ -1,3 +1,10 @@
+# 8/17/23
+* Continue developing profile definitions
+* Finalize the minimal profile - include org or not? other keys?
+* Finalize the basic profile
+* What other profile do we need vs. menu approach?
+
+
 # 8/3/23
 * Data volume management - solve the problem of wire & cost
   * Sampling - session level, on error, etc. 
