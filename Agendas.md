@@ -3,6 +3,7 @@
 * Finalize the basic profile - enough to get timing, errors, org
 * Finalize "extended" and "verbose" profiles
 * What other profiles do we need vs. menu approach?
+* How do these profiles interact with the non-http call graph
 
 
 # 8/17/23
