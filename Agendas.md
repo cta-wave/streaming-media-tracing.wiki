@@ -7,7 +7,7 @@
   * Table for parameters with profile designations where appropriate
   * Appendix/Examples section in the same doc
     * Deep dives with explanations & diagrams
-* Specification timeline - first draft written by the end of the year, publish by the end of Q1
+* Specification timeline - first draft by the end of the year, publish by the end of Q1
 
 * Continue developing profile definitions
   * Finalize minimal definition - focus on http status code and/or ps-error
