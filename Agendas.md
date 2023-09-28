@@ -1,3 +1,14 @@
+# 10/19/23
+* Open chair position & call for authors
+* Document draft status
+* Continue developing profile definitions
+  * Finalize minimal definition - focus on http status code and/or ps-error
+  * Finalize the basic profile - enough to get timing, errors, org
+  * Finalize "extended" and "verbose" profiles
+  * What other profiles do we need vs. menu approach?
+  * How do these profiles interact with the non-http call graph
+
+
 # 9/28/23
 * Open chair position & call for authors
 * Specification structure
@@ -11,14 +22,6 @@
   * Example Annex section in the same doc
     * Deep dives with explanations & diagrams
 * Specification timeline - first draft by the end of the year, publish by the end of Q1
-
-* Continue developing profile definitions
-  * Finalize minimal definition - focus on http status code and/or ps-error
-  * Finalize the basic profile - enough to get timing, errors, org
-  * Finalize "extended" and "verbose" profiles
-  * What other profiles do we need vs. menu approach?
-  * How do these profiles interact with the non-http call graph
-
 
 # 8/31/23
 * Continue developing profile definitions
