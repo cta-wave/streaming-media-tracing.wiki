@@ -1,11 +1,14 @@
 # 9/28/23
 * Open chair position & call for authors
 * Specification structure
+  * Goals & scope + boiler plate
+  * HTTP pull scope + DNS + how it interoperates with push, object lineage/transformations, export
   * Hammer out all language that describes the structure of the trace-data header, minus parameters
+    * Explicit section addressing dependencies - cmcd/cmsd, trace context, cache status, proxy status
+    * Introduce profiles conceptually first with definitions
   * Define list of parameters & values with profile designations
-  * Introduce profiles conceptually first with definitions
   * Table for parameters with profile designations where appropriate
-  * Appendix/Examples section in the same doc
+  * Example Annex section in the same doc
     * Deep dives with explanations & diagrams
 * Specification timeline - first draft by the end of the year, publish by the end of Q1
 
