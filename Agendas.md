@@ -1,4 +1,4 @@
-# 12/14/23
+# 1/18/24
 * Reiterate open chair position and beg for authors
 * Work through list of parameters, assigning profiles and working through text where available.
 * Start with the sc field, discussing how to "leave out" fields without confusing processors.
