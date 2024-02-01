@@ -1,4 +1,9 @@
-# 1/18/24
+# 2/29/24
+* Review Entity Aggregation
+* Review specific fields, especially with an eye to aggregation rules
+* Discuss any interest in Proof-of-Concept from SVTA QoE WG
+
+# 2/1/24
 * Reiterate open chair position and beg for authors
 * Work through list of parameters, assigning profiles and working through text where available.
 * Start with the sc field, discussing how to "leave out" fields without confusing processors.
