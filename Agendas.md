@@ -1,3 +1,8 @@
+# 3/14/24
+* Touch base on error code parameter
+* Review Entity Aggregation
+* Review specific fields, especially with an eye to aggregation rules
+
 # 2/29/24
 * Review Entity Aggregation
 * Review specific fields, especially with an eye to aggregation rules
